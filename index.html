@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>โรงเรียนชัยนาทพิทยาคม</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Scroll Progress -->
+    <div class="scroll-indicator"></div>
+
+    <!-- Particle Canvas -->
+    <canvas id="particleCanvas"></canvas>
+
+    <div class="container">
+        <header id="header">
+            <div class="logo" id="logo">🎓</div>
+            <h1 id="mainTitle">โรงเรียนชัยนาทพิทยาคม</h1>
+            <p class="subtitle" id="subtitle">CHAINATPITTAYAKOM SCHOOL</p>
+        </header>
+
+        <div class="content" id="mainContent">
+            <!-- Home Page -->
+            <div class="page-home active">
+                <h2>ยินดีต้อนรับสู่แพลตฟอร์มการเรียนรู้ออนไลน์</h2>
+                
+                <div class="features" id="featuresContainer">
+                    <div class="feature-card">
+                        <div class="feature-icon">💻</div>
+                        <h3>เนื้อหาครบถ้วน</h3>
+                        <p>บทเรียนวิทยาการคำนวณและการออกแบบเทคโนโลยีสำหรับนักเรียนระดับมัธยมปลาย</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🎯</div>
+                        <h3>เรียนรู้ได้ทุกที่</h3>
+                        <p>เข้าถึงบทเรียนได้ตลอดเวลา เรียนรู้ตามจังหวะของคุณเอง</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">📱</div>
+                        <h3>ออกแบบทันสมัย</h3>
+                        <p>เว็บไซต์ที่ใช้งานง่าย ตอบสนองบนทุกอุปกรณ์ Modern และสวยงาม</p>
+                    </div>
+                    
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3>เทคโนโลยีล่าสุด</h3>
+                        <p>เรียนรู้เทคโนโลยีและทักษะที่จำเป็นในศตวรรษที่ 21</p>
+                    </div>
+                </div>
+
+                <button class="start-btn" onclick="showLesson()">
+                    🎓 เริ่มเรียนเลย
+                </button>
+            </div>
+
+            <!-- Lesson Page -->
+            <div class="page-lesson">
+                <h2>📚 วิทยาการคำนวณและการออกแบบเทคโนโลยี</h2>
+                <p style="text-align: center; color: #667eea; font-size: 1.1em; margin-bottom: 30px;">
+                    หลักสูตรสำหรับนักเรียนระดับชั้นมัธยมศึกษาตอนปลาย
+                </p>
+
+                <div class="lesson-grid" id="lessonGrid">
+                    <div class="lesson-card">
+                        <span class="lesson-number">1</span>
+                        <h3>พื้นฐานวิทยาการคำนวณ</h3>
+                        <ul>
+                            <li>ความคิดเชิงคำนวณ (Computational Thinking)</li>
+                            <li>อัลกอริทึมและการแก้ปัญหา</li>
+                            <li>ข้อมูลและสารสนเทศ</li>
+                            <li>การคิดเชิงตรรกะ</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-card">
+                        <span class="lesson-number">2</span>
+                        <h3>การเขียนโปรแกรม</h3>
+                        <ul>
+                            <li>หลักการเขียนโปรแกรม</li>
+                            <li>โครงสร้างข้อมูลพื้นฐาน</li>
+                            <li>การใช้ภาษา Python/JavaScript</li>
+                            <li>การ Debug และแก้ไขข้อผิดพลาด</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-card">
+                        <span class="lesson-number">3</span>
+                        <h3>การออกแบบเว็บไซต์</h3>
+                        <ul>
+                            <li>HTML และโครงสร้างหน้าเว็บ</li>
+                            <li>CSS และการตกแต่งรูปแบบ</li>
+                            <li>Responsive Web Design</li>
+                            <li>UX/UI Design Principles</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-card">
+                        <span class="lesson-number">4</span>
+                        <h3>ฐานข้อมูลและเครือข่าย</h3>
+                        <ul>
+                            <li>แนวคิดฐานข้อมูล</li>
+                            <li>SQL พื้นฐาน</li>
+                            <li>เครือข่ายคอมพิวเตอร์</li>
+                            <li>ความปลอดภัยทางไซเบอร์</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-card">
+                        <span class="lesson-number">5</span>
+                        <h3>โครงงานและนวัตกรรม</h3>
+                        <ul>
+                            <li>การวางแผนโครงงาน</li>
+                            <li>Design Thinking Process</li>
+                            <li>การสร้างต้นแบบ (Prototype)</li>
+                            <li>การนำเสนอผลงาน</li>
+                        </ul>
+                    </div>
+
+                    <div class="lesson-card">
+                        <span class="lesson-number">6</span>
+                        <h3>เทคโนโลยีอนาคต</h3>
+                        <ul>
+                            <li>ปัญญาประดิษฐ์ (AI) เบื้องต้น</li>
+                            <li>Internet of Things (IoT)</li>
+                            <li>Blockchain และ Cryptocurrency</li>
+                            <li>จริยธรรมทางเทคโนโลยี</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <button class="back-btn" onclick="showHome()">
+                    ← กลับหน้าหลัก
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
